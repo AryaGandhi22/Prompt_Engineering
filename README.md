@@ -80,6 +80,22 @@ Explain Operating System in 2-3 sentences.
 
 > **Note:** The `.env` file is excluded from GitHub using `.gitignore` to keep the API key secure.
 
-## Author
-
-**Arya Prashant Gandhi**
+## Output -
+```
+============================================================
+Temperature: 0.0
+============================================================
+An operating system (OS) is the core software that manages a computer’s hardware resources—such as the CPU, memory, storage, and peripheral devices—and provides common services for application programs. It handles tasks like process scheduling, memory allocation, file management, and device I/O, acting as an intermediary that enables efficient, secure, and user-friendly interaction between hardware and software.
+============================================================
+Temperature: 0.3
+============================================================
+An operating system (OS) is the core software that manages a computer’s hardware resources—such as the CPU, memory, storage, and I/O devices—and provides common services for application programs. It handles tasks like process scheduling, memory allocation, file management, and device communication, enabling users and software to run efficiently and securely. In short, the OS acts as the intermediary between hardware and applications, ensuring that resources are used effectively and that programs can execute without conflict.
+============================================================
+Temperature: 0.7
+============================================================
+An operating system is the core software that manages a computer’s hardware resources—such as the CPU, memory, storage, and I/O devices—while providing a stable, abstracted environment for applications to run. It handles scheduling, memory allocation, file management, and security, enabling users and programs to interact with the machine through a consistent interface.
+============================================================
+Temperature: 1.0
+============================================================
+An operating system corralls the hardware and software resources of a computer, managing tasks such as memory allocation, process scheduling, and I/O operations. It provides a stable interface for applications, handling everything from file management to networking, while ensuring system security and reliability. In essence, it acts as the invisible backbone that lets users and programs interact smoothly with the machine.
+```
